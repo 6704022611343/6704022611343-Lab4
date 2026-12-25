@@ -2,6 +2,7 @@ body {
     background-color: #d3e6eb;
     font-family: Tahoma, sans-serif;
 }
+
 h1 {
     color: blue;
     font-size: 40px;
@@ -9,7 +10,6 @@ h1 {
 }
 .name {
     color: #cf0606;
-    
 }
 #title {
     color: darkblue;
