@@ -1,3 +1,4 @@
+/* ขั้นที่ 1: ตัวแปรและค่าพื้นฐาน */
 :root {
   --color-primary: #1e5aa8;
   --color-accent: #f2994a;
@@ -124,13 +125,13 @@ a {
   color: var(--color-muted);
 }
 
-
+/* ขั้นที่ 3: ลิงก์ในย่อหน้าแนะนำตัว (ใช้ .bio a แทน .profile-card a เพื่อไม่ทับ .button) */
 .bio a {
   color: var(--color-primary);
   font-weight: 700;
 }
 
-
+/* ขั้นที่ 5: ตัวเลือกขั้นสูง */
 .site-footer a[href^="mailto:"]::before {
   content: "";
 }
@@ -157,7 +158,7 @@ h2 + .tag-list {
   font-weight: 700;
 }
 
-
+/* ขั้นที่ 6: การสืบทอดในส่วนท้าย */
 .site-footer {
   color: var(--color-muted);
   text-align: center;
@@ -167,7 +168,7 @@ h2 + .tag-list {
   color: inherit;
 }
 
-
+/* ขั้นที่ 7: หน่วย rem, ch และแบบอักษร */
 h1 {
   font-size: 2rem;
   line-height: 1.3;
@@ -191,7 +192,7 @@ h2 {
   width: calc(50% - var(--space-s));
 }
 
-
+/* ขั้นที่ 8: สี ค่าแอลฟา และอัตราส่วน */
 .card:hover {
   background: rgb(30 90 168 / 0.04);
 }
@@ -210,7 +211,7 @@ h2 {
   color: #9a3412;
 }
 
-
+/* ขั้นที่ 9: ธีมมืดด้วยตัวแปร (เปิดใช้ชั่วคราวด้วย <body class="dark"> แล้วลบออกหลังตรวจ) */
 body.dark {
   --color-bg: #111827;
   --color-surface: #1f2937;
@@ -224,7 +225,7 @@ body.dark .badge {
   color: #1f2933;
 }
 
-
+/* ขั้นที่ 10: การกำหนดตำแหน่งและ z-index */
 .site-header {
   position: sticky;
   top: 0;
@@ -256,7 +257,7 @@ body.dark .badge {
   text-decoration: none;
 }
 
-
+/* ขั้นที่ 11: การไล่ระดับสี เงา และเส้นขอบ */
 .site-header {
   background: linear-gradient(135deg, var(--color-primary), #2563eb);
 }
@@ -277,7 +278,7 @@ body.dark .badge {
   border-left: 6px solid var(--color-accent);
 }
 
-
+/* ขั้นที่ 12: ข้อความ ขนาดรูป และการล้น */
 .logo {
   text-transform: uppercase;
   letter-spacing: 1px;
@@ -301,7 +302,7 @@ body.dark .badge {
   white-space: normal;
 }
 
-
+/* ขั้นที่ 13: การแปลงรูปทรงและตัวชี้เมาส์ */
 .button {
   cursor: pointer;
 }
@@ -318,7 +319,7 @@ body.dark .badge {
   transform: rotate(-8deg);
 }
 
-
+/* ขั้นที่ 14: ตารางและรายการ */
 table {
   width: 100%;
   border-collapse: collapse;
@@ -350,7 +351,7 @@ caption {
   color: var(--color-accent);
 }
 
-
+/* ขั้นที่ 15: การซ่อนและการแสดง */
 .is-hidden {
   display: none;
 }
