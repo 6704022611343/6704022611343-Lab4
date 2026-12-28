@@ -1,13 +1,91 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
- <meta charset="UTF-8">
- <title>My Web</title>
- <link rel="stylesheet"href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>นายภูชิสส์ เขียวสนั่น | My Web</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sarabun:wght@400;700">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
- <h1 id="title">My Profile</h1>
- <p class="name">นายภูชิสส์ เขียวสนั่น</p>
- <img src="images/profile.jpg"alt="รูปโปรไฟล์"width="120">
+  <header class="site-header">
+    <p class="logo">My Web</p>
+    <nav class="site-nav">
+      <a href="#profile">หน้าแรก</a>
+      <a href="#skills">ทักษะ</a>
+      <a href="#contact">ติดต่อ</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card profile-card" id="profile">
+      <img src="images/profile.jpg" alt="รูปโปรไฟล์" width="120" height="120">
+      <h1>นายภูชิสส์ เขียวสนั่น </h1>
+      <span class="badge">ใหม่</span>
+      <p class="role">นักศึกษาชั้นปี 3 สาขาวิชา MC</p>
+      <p class="bio">ผมชื่อนายภูชิสส์ เขียวสนั่น รหัสนักศึกษา 6704022611343 ดูผลงานได้ที่
+        <a href="https://github.com/6704022611343">GitHub</a>
+      </p>
+      <a class="button" href="#contact">ติดต่อ พู</a>
+    </section>
+
+    <section class="card skills" id="skills">
+      <h2>ทักษะ</h2>
+      <ul class="tag-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Git</li>
+      </ul>
+    </section>
+
+    <section class="card" id="schedule">
+      <h2>ตารางเรียน</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>ภาคเรียนที่ 2</caption>
+          <thead>
+            <tr>
+              <th>วัน</th>
+              <th>วิชา</th>
+              <th>เวลา</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>จันทร์</td>
+              <td>Mathematical Modeling and Computer Simulation</td>
+              <td>09:00</td>
+            </tr>
+            <tr>
+              <td>อังคาร</td>
+              <td>Sciences and Technology for Quality of Life and Society</td>
+              <td>13:00</td>
+            </tr>
+            <tr>
+              <td>พุธ</td>
+              <td>Seminar</td>
+              <td>08:00</td>
+            </tr>
+            <tr>
+              <td>พฤหัสบดี</td>
+              <td>Theory of Computation</td>
+              <td>13:00</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card note" id="notice">
+      <p>ส่งงานภายในวันศุกร์</p>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <a href="mailto:s6704022611343@email.kmutnb.ac.th">s6704022611343@email.kmutnb.ac.th</a> |
+    <a href="files/resume.pdf">Resume</a> |
+    © 2026 นายภูชิสส์ เขียวสนั่น 
+  </footer>
+  <a class="to-top" href="#profile">▲ กลับขึ้นบน</a>
 </body>
 </html>
